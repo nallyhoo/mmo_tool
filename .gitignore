@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Project specific
+tool editor/myenv/
+tool editor/env/
+cookies.txt
+*.jpg
+*.png
+*.mp4
+*.mp3
